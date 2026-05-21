@@ -1,0 +1,26 @@
+/*Documento CSS*/
+
+body{background-color: aqua;
+    font-family: 'Times New Roman', Times, serif;}
+
+    h1 {font-size: 3em ;
+    color: tomato;
+padding: 16px
+margin-bottom: 24px;}
+
+    h2 {color: green;
+    padding: 16px
+    margin-bottom: 24px;}
+
+    h3 {color: silver;
+    padding: 16px
+    margin-bottom: 24px;}
+
+    h4 {color: greenyellow;}
+
+    h5 {color: blue;}
+
+    h6 {text-transform: uppercase;}
+
+    h2, h3, h4, h5, h6 {padding: 8px 0px;}
+

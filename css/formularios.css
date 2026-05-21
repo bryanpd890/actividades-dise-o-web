@@ -1,0 +1,57 @@
+body{
+    font-family: Arial;
+    margin:40px;
+    background-color: rgb(95, 183, 237);
+}
+
+/* CONTENEDOR SUPERIOR */
+
+.contenedor{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:40px;
+}
+
+.texto-izquierda{
+    width:60%;
+}
+
+.formulario-derecha{
+    width:30%;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input, textarea{
+    margin-bottom:10px;
+    padding:8px;
+}
+
+textarea{
+    height:80px;
+}
+
+button{
+    padding:10px;
+}
+
+/* GALERIA */
+
+.galeria{
+    display:flex;
+    justify-content:space-between;
+}
+
+.imagen{
+    text-align:center;
+}
+
+.imagen img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:8px;
+}
